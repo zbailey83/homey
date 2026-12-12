@@ -1,0 +1,6 @@
+{
+  "name": "Home Automation 3D",
+  "description": "Interactive 3D smart-home model viewer with room levels, lighting atmospheres, and live device controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
